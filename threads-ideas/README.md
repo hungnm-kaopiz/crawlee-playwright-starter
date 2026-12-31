@@ -10,21 +10,25 @@ Cần [Bun](https://bun.com) 1.5 trở lên.
 bun install
 bun run browsers   # một lần, tải Chromium
 bun run try        # thử nhỏ: 2 từ khóa, 3 bài, khoảng 5 trang
-bun run start      # đầy đủ: khoảng 50 trang
+bun run start      # đầy đủ: khoảng 60 trang, 6 phút
 ```
 
-Kết quả nằm trong `output/<ngày>/`:
+Kết quả nằm trong `output/<ngày>_<giờ chạy>/`, được lưu dần sau mỗi bài:
 
 | File | Dùng để |
 |---|---|
 | `report.md` | Đọc nhanh |
-| `ai-prompt.md` | Dán vào chatbot để lấy xu hướng và ý tưởng content |
+| `ai-prompt.md` | Dán vào chatbot để lấy xu hướng và ý tưởng content (10 comment mỗi bài) |
 | `posts.csv`, `comments.csv` | Mở bằng Excel |
 | `data.json` | Dùng cho code khác |
 
 ## Tùy chọn
 
-Sửa chủ đề và từ khóa trong `topics.json`. Từ khóa có chữ hoa sẽ phân biệt hoa thường (`AI` khác `ai`).
+Sửa chủ đề trong `topics.json`: nhóm > chủ đề > chủ đề con > danh sách từ. Từ **đầu tiên** dùng để tìm trên Threads (mỗi từ là một trang phải mở), cả danh sách dùng để nhận diện chủ đề của bài. Từ có chữ hoa sẽ phân biệt hoa thường (`AI` khác `ai`).
+
+Bài được xếp vào chủ đề có nhiều từ khớp nhất. Cách này không hiểu nội dung nên vẫn có bài xếp sai; `ai-prompt.md` yêu cầu chatbot phân loại lại.
+
+Ba nhóm đầu theo [báo cáo Threads Việt Nam của YouNet Media](https://younetmedia.com/nguoi-dung-viet-thuc-su-quan-tam-dieu-gi-tren-threads/). Nhóm "Quan hệ & Xã hội" và cách chia chủ đề con là lựa chọn của dự án này.
 
 | Tùy chọn | Mặc định | Ý nghĩa |
 |---|---|---|
@@ -40,9 +44,10 @@ Ví dụ: `bun run start --hours 48 --max-posts 10`
 ## Giới hạn
 
 - Chỉ đọc phần Threads gửi cho khách chưa đăng nhập: khoảng 20 bài mỗi từ khóa và 25 comment gốc mỗi bài. "Nhiều nhất" là nhiều nhất trong số đó, không phải trên toàn Threads.
+- Chỉ giữ bài tiếng Việt có dấu. Bỏ comment không có like hoặc có link.
 - Ngày càng cũ thì càng ít bài, vì Threads không cho khách lọc theo ngày.
 - Threads đổi cấu trúc trang thì `src/parse.ts` có thể phải sửa.
-- Tool chờ 4 giây giữa các trang và dừng khi bị từ chối. Tool không đăng nhập, không dùng proxy, không vượt captcha.
+- Tool chờ 4 giây giữa các trang, bỏ qua trang bị lỗi mạng và dừng hẳn khi bị từ chối. Tool không đăng nhập, không dùng proxy, không vượt captcha.
 
 ## Trước khi dùng
 

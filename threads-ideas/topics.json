@@ -1,12 +1,70 @@
 {
-  "Công việc": ["công việc", "đi làm"],
-  "Tài chính": ["tiết kiệm tiền", "đầu tư"],
-  "Tình cảm": ["người yêu", "chia tay"],
-  "Gia đình": ["gia đình", "nuôi con"],
-  "Ăn uống": ["quán ăn", "nấu ăn"],
-  "Du lịch": ["du lịch", "đà lạt"],
-  "Công nghệ": ["công nghệ", "AI"],
-  "Giải trí": ["phim", "ca sĩ"],
-  "Sức khỏe": ["sức khỏe", "giảm cân"],
-  "Học tập": ["đại học", "học tiếng anh"]
+  "Giải trí & Văn hóa đại chúng": {
+    "Chương trình & phim": {
+      "Gameshow": ["anh trai say hi", "gameshow", "chông gai", "chị đẹp", "em xinh", "thí sinh", "tập mới", "chương trình"],
+      "Phim": ["phim", "ra rạp", "rạp phim", "diễn viên", "đạo diễn", "nam chính", "nữ chính", "netflix"]
+    },
+    "Âm nhạc & thần tượng": {
+      "Concert": ["đi concert", "concert", "fanmeeting", "săn vé", "bán vé", "sân khấu", "setlist"],
+      "Nghệ sĩ & fan": ["ca sĩ", "idol", "fandom", "album", "MV", "rapper", "bài hát", "nghệ sĩ"]
+    },
+    "Trend & hài": {
+      "Trend": ["trend", "viral", "manifest", "mnf", "bắt trend"],
+      "Hài & drama": ["drama", "hài hước", "meme", "cười xỉu", "bóc phốt", "hóng"]
+    },
+    "Thể thao & game": {
+      "Bóng đá": ["đội tuyển việt nam", "bóng đá", "đội tuyển", "world cup", "cầu thủ", "trận đấu", "ngoại hạng"],
+      "Game": ["liên quân", "chơi game", "game thủ", "esports", "liên minh", "steam"]
+    }
+  },
+  "Tiêu dùng & Đời sống": {
+    "Ăn uống": {
+      "Quán xá": ["review quán", "quán ăn", "quán cà phê", "quán cafe", "nhà hàng", "món ngon", "đồ ăn", "trà sữa"],
+      "Nấu ăn": ["nấu ăn", "công thức", "nấu cơm", "vào bếp", "nguyên liệu", "nồi chiên"]
+    },
+    "Làm đẹp & thời trang": {
+      "Skincare & mỹ phẩm": ["mỹ phẩm", "skincare", "kem chống nắng", "da dầu", "trị mụn", "makeup", "son môi", "serum"],
+      "Thời trang": ["phối đồ", "outfit", "quần áo", "váy", "local brand", "túi xách", "giày"]
+    },
+    "Du lịch": {
+      "Kinh nghiệm đi": ["du lịch", "vé máy bay", "khách sạn", "homestay", "lịch trình", "visa", "phượt"],
+      "Điểm đến": ["đà lạt", "đà nẵng", "phú quốc", "sapa", "hội an", "nha trang", "thái lan"]
+    },
+    "Nhà ở": {
+      "Thuê nhà": ["thuê nhà", "phòng trọ", "thuê trọ", "chủ trọ", "chủ nhà", "ở ghép"],
+      "Mua nhà": ["mua nhà", "giá nhà", "chung cư", "bất động sản", "vay ngân hàng", "trả góp"]
+    },
+    "Công nghệ": {
+      "AI": ["ChatGPT", "AI", "Gemini", "Claude", "trí tuệ nhân tạo", "prompt"],
+      "Thiết bị": ["điện thoại", "iphone", "laptop", "samsung", "macbook", "máy ảnh", "tai nghe"]
+    }
+  },
+  "Phát triển cá nhân & Sống khỏe": {
+    "Công việc & sự nghiệp": {
+      "Công sở": ["đồng nghiệp", "sếp", "công ty", "văn phòng", "công sở", "tăng ca", "KPI", "deadline"],
+      "Tìm việc & nghỉ việc": ["phỏng vấn", "nghỉ việc", "tìm việc", "thất nghiệp", "ứng tuyển", "CV", "nhảy việc", "thực tập"]
+    },
+    "Tài chính": {
+      "Lương & chi tiêu": ["lương", "thu nhập", "chi tiêu", "sinh hoạt phí", "hết tiền", "nợ", "vật giá"],
+      "Tiết kiệm & đầu tư": ["tiết kiệm", "đầu tư", "chứng khoán", "cổ phiếu", "giá vàng", "crypto", "gửi ngân hàng"]
+    },
+    "Học tập": {
+      "Đại học": ["đại học", "du học", "sinh viên", "học phí", "giảng viên", "tốt nghiệp", "chọn ngành", "điểm thi"],
+      "Ngoại ngữ & kỹ năng": ["học tiếng anh", "ielts", "tiếng trung", "tiếng hàn", "tự học", "kỹ năng"]
+    },
+    "Sức khỏe & tinh thần": {
+      "Tinh thần": ["áp lực", "trầm cảm", "lo âu", "burnout", "chữa lành", "mất ngủ", "tâm lý"],
+      "Sức khỏe & vận động": ["tập gym", "sức khỏe", "chạy bộ", "yoga", "bác sĩ", "bệnh viện", "pilates"]
+    }
+  },
+  "Quan hệ & Xã hội": {
+    "Tình cảm": {
+      "Yêu đương": ["người yêu", "crush", "bạn trai", "bạn gái", "hẹn hò", "độc thân", "tỏ tình"],
+      "Chia tay & hôn nhân": ["chia tay", "người yêu cũ", "kết hôn", "ly hôn", "ngoại tình", "đám cưới", "lấy chồng", "lấy vợ"]
+    },
+    "Gia đình & giới": {
+      "Gia đình & con cái": ["nuôi con", "bố mẹ", "ba mẹ", "mẹ chồng", "sinh con", "đẻ con", "em bé"],
+      "Vai trò giới": ["đàn ông", "phụ nữ", "bình đẳng giới", "nội trợ", "định kiến", "gia trưởng"]
+    }
+  }
 }

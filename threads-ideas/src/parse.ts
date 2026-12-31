@@ -69,11 +69,12 @@ export function parseSearch(html: string): Post[] {
         .map(toPost);
 }
 
-/** Most liked comments first. The post author's own replies and image-only comments are left out. */
+/** Most liked comments first, without the post author's replies and the usual noise: no likes, no text, or a link. */
 export function parseComments(html: string, postAuthor: string, max: number): Comment[] {
     return findRawPosts(html)
-        .filter((raw) => raw.text_post_app_info?.is_reply && raw.user.username !== postAuthor && raw.caption?.text.trim())
-        .map((raw) => ({ text: raw.caption!.text.trim(), likes: raw.like_count ?? 0, postedAt: toIso(raw.taken_at) }))
+        .filter((raw) => raw.text_post_app_info?.is_reply && raw.user.username !== postAuthor)
+        .map((raw) => ({ text: raw.caption?.text.trim() ?? '', likes: raw.like_count ?? 0, postedAt: toIso(raw.taken_at) }))
+        .filter((comment) => comment.likes > 0 && comment.text && !/https?:\/\//i.test(comment.text))
         .sort((a, b) => b.likes - a.likes)
         .slice(0, max);
 }

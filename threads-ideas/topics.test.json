@@ -1,4 +1,8 @@
 {
-  "Công việc": ["công việc"],
-  "Du lịch": ["du lịch"]
+  "Phát triển cá nhân & Sống khỏe": {
+    "Tài chính": { "Lương & chi tiêu": ["lương", "thu nhập", "chi tiêu"] }
+  },
+  "Tiêu dùng & Đời sống": {
+    "Du lịch": { "Kinh nghiệm đi": ["du lịch", "vé máy bay", "khách sạn"] }
+  }
 }
