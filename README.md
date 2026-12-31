@@ -28,6 +28,10 @@ docker run --init --ipc=host -m 2g \
 - The exit code is 1 if any request failed.
 - When upgrading Playwright, change it in `package.json` and in the `Dockerfile` image tag together.
 
+## Also in this repo
+
+- [`threads-ideas/`](threads-ideas/): a standalone tool that collects public Threads posts for content ideas. It has its own `package.json`.
+
 ## Links
 
 - [Documentation](https://crawlee.dev/js/api/playwright-crawler/class/PlaywrightCrawler)
