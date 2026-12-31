@@ -11,6 +11,7 @@ export interface SelectOptions {
     to: Date;
     maxPosts: number;
     minComments: number;
+    vietnameseOnly: boolean;
 }
 
 /** The same for copies of a viral text that differ only in their ending, case or punctuation. */
@@ -23,7 +24,10 @@ export const isVietnamese = (text: string) =>
 export function isEligible(post: Post, options: SelectOptions): boolean {
     const postedAt = new Date(post.postedAt);
     return (
-        postedAt >= options.from && postedAt < options.to && post.comments >= options.minComments && isVietnamese(post.text)
+        postedAt >= options.from &&
+        postedAt < options.to &&
+        post.comments >= options.minComments &&
+        (!options.vietnameseOnly || isVietnamese(post.text))
     );
 }
 
